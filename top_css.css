@@ -1,0 +1,175 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+/*INICIO DAS CONFIGURAÇÕES DO HEADER*/
+
+header{
+    display: flex;
+    flex-direction: column;
+    background-color: #B7D8CD;
+    border-radius: 0px 0px 33% 33%;
+    
+    /* Apply the animation properties */
+    animation-name: fadeInDown;
+    animation-duration: 1s; /* How long the animation takes */
+    animation-fill-mode: forwards; /* Keep the element in its final state after animation */
+    /* Other styling for the element */
+    padding: 20px;
+    border: 1px solid #ccc;
+    /* Optional: Add a delay if needed */
+    /* animation-delay: 0.5s; */
+}
+
+/* Define the keyframes for the animation */
+@keyframes fadeInDown {
+    /* Starting state (0%) */
+    0% {
+        opacity: 0; /* Fully transparent */
+        transform: translateY(-20px); /* Start 20px above final position */
+    }
+    /* Ending state (100%) */
+    
+    100% {
+        opacity: 1; /* Fully opaque */
+        transform: translateY(0); /* End at final position */
+        -ms-transform-origin-x: 50%;
+    }
+}
+
+
+
+section#banner-welcome{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    gap: 50px;
+}
+
+
+img#img-welcome{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+}
+
+div#tittle-welcome {
+    display: flex;
+    flex-direction: column;
+    font-size: 25px;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: thin 100;
+    font-style: italic;
+    color: white;
+    text-shadow: 0px 0px 50px gold;
+}
+
+
+nav{
+    align-self:center;
+    width: 600px;
+    margin-left: 35vw;
+}
+
+nav ul{
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin-top: 10px;
+    gap: 50px;
+    font-size: 25px;
+    padding: 10px;
+}
+
+
+
+nav ul li:hover{
+    text-decoration: underline;
+    color: white;
+    text-shadow: 1px 1px 10px rgb(247, 56, 177);
+    transition: 1s;
+}
+
+nav ul li:hover::before{
+    transition: 0.5s;
+    position: absolute; /* Evita que o texto "pule" ao aparecer a flor */ 
+}
+
+nav ul li:hover::after{
+    text-shadow: 1px 1px 10px rgb(247, 56, 177);
+    cursor: pointer;
+    text-decoration: underline;
+    transition: 0.5s;
+}
+
+span.icon{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+}
+
+
+nav ul li a{
+    color: black;
+    text-decoration: none;
+    margin: 5px;
+}
+
+
+nav ul li a:hover{
+    color: white;
+}
+
+/*FIM DAS CONFIGURAÇÕES DO HEADER*/
+
+/* INICIO DAS CONFIGURAÇÕES DO "SOBRE MIM" */
+
+section#sobre{
+    height: 800vh;
+    background-color: rgba(241, 175, 189,0.5);
+
+    /* Apply the animation properties */
+    animation-name: fadeInDown2;
+    animation-duration: 5s; /* How long the animation takes */
+    animation-fill-mode: forwards; /* Keep the element in its final state after animation */
+    /* Other styling for the element */
+    padding: 20px;
+    border: 1px solid #ccc;
+    /* Optional: Add a delay if needed */
+    /* animation-delay: 0.5s; */
+}
+
+/* Define the keyframes for the animation */
+@keyframes fadeInDown2 {
+    /* Starting state (0%) */
+    0% {
+        opacity: 0; /* Fully transparent */
+        transform: translateY(-20px) translateZ(-80px); /* Start 20px above final position */
+    }
+    /* Ending state (100%) */
+    100% {
+        opacity: 1; /* Fully opaque */
+        transform: translateY(0) translateZ(0); /* End at final position */
+    }
+}
+  
+
+/*OLÁ COMO VOCÊ ESTÁ? ANIMAÇÃO! */
+
+
+section#introducing h1.intro{
+    font-family: "Pinyon Script", cursive;
+    font-weight: 100 thin;
+    font-style: normal;
+    font-size: 100px;
+    margin-left: 10vw;
+    margin-top: 2vh;
+}
+
+.intro{
+    color: #81B8DF;
+    text-shadow: 0px 0px 1px black;
+}
